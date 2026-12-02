@@ -247,6 +247,11 @@ export function csvText(headers, rows) {
 }
 
 export function downloadText(filename, content, mime = 'text/plain;charset=utf-8') {
+  // Android shell: save through the native bridge (see android/). Browsers fall through to the anchor download.
+  if (globalThis.BenaNative?.saveText) {
+    globalThis.BenaNative.saveText(filename, content, mime);
+    return;
+  }
   const blob = new Blob([content], { type: mime });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
@@ -271,7 +276,9 @@ export function showPrintable(innerHtml, title = 'تقرير') {
       </div>
     </div>
     <div class="print-sheet">${innerHtml}</div>`;
-  root.querySelector('[data-print]').onclick = () => window.print();
+  root.querySelector('[data-print]').onclick = () => (globalThis.BenaNative?.printPage
+    ? globalThis.BenaNative.printPage()
+    : window.print());
   root.querySelector('[data-print-close]').onclick = () => { root.hidden = true; root.innerHTML = ''; };
 }
 

@@ -1,0 +1,8 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+# Generated on every build by the copyWebAssets task; the source lives at the repository root.
+app/src/main/assets/web/
