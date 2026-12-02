@@ -1,0 +1,11 @@
+{
+  "name": "bena-ak-engineer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BENA'AK ENGINEER - offline-first field engineering assistant (PWA)",
+  "scripts": {
+    "test": "node --test tests/core.test.mjs"
+  },
+  "license": "UNLICENSED"
+}

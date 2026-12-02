@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="BENA'AK ENGINEER">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2563eb" stroke-opacity=".22" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#101d32"/>
+  <rect width="512" height="512" rx="96" fill="url(#grid)"/>
+  <!-- set square -->
+  <path d="M120 372 L120 140 L300 372 Z" fill="none" stroke="#f59e0b" stroke-width="22" stroke-linejoin="round"/>
+  <!-- ruler -->
+  <rect x="236" y="96" width="176" height="56" rx="10" transform="rotate(45 324 124)" fill="#0d9488"/>
+  <path d="M276 150 l14 14 M300 126 l14 14 M324 102 l14 14" stroke="#e6edf7" stroke-width="6" stroke-linecap="round" transform="rotate(45 324 124)"/>
+  <!-- base line -->
+  <path d="M96 404 H416" stroke="#60a5fa" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "name": "BENA'AK ENGINEER",
+  "short_name": "BENA'AK",
+  "description": "مساعد هندسي ميداني بالعربية يعمل دون اتصال",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F3F5F7",
+  "theme_color": "#101D32",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
